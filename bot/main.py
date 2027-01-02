@@ -32,7 +32,7 @@ from .zones import linkedin_locations
 
 MAX_DETAIL_TRIES = 24  # ~2 ore di giri ogni 5 minuti
 SALARY_LOOKUP_SECONDS = 25   # tempo massimo per giro per cercare la RAL sui siti carriere
-ALERT_AFTER_FAILS = 6   # ~2 ore di errori di fila prima di avvisarti
+ALERT_AFTER_FAILS = 24  # ~2 ore di errori di fila (un giro ogni 5 minuti) prima di avvisarti
 
 
 def _clean(msg: str) -> str:
